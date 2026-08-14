@@ -1,0 +1,6 @@
+[
+  {"sku": "SKU-1001", "name": "Wireless Mouse", "category": "Electronics", "list_price": 19.99},
+  {"sku": "SKU-1002", "name": "Mechanical Keyboard", "category": "Electronics", "list_price": 49.50},
+  {"sku": "SKU-1003", "name": "USB-C Cable", "category": "Accessories", "list_price": 9.99},
+  {"sku": "SKU-1004", "name": "Standing Desk Mat", "category": "Office", "list_price": 120.00}
+]
